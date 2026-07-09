@@ -1,0 +1,14 @@
+.scroll-progress{
+    position:fixed;
+    top:0;
+    left:0;
+    height:4px;
+    background:linear-gradient(
+        90deg,
+        #0d6efd,
+        #00bfff,
+        #D4AF37
+    );
+    z-index:999999;
+    transition:width .15s linear;
+}

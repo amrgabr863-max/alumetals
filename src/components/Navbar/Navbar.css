@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.navbar{
+    .navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    background:#08192f;
+    z-index:1000;
+}
+}
+
+.navbar.active{
+    background:#08192f;
+    box-shadow:0 8px 30px rgba(0,0,0,.25);
+    height:75px;
+}
+
+
+
+.logo span{
+    font-size:18px;
+    color:#f4b400;
+    margin-right:6px;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:700;
+    color:#fff;
+    white-space:nowrap;
+    flex:1;
+}inks{
+    display:flex;
+    list-style:none;
+    gap:35px;
+    align-items:center;
+}
+
+.nav-links li{
+    position:relative;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:3px;
+    background:#f4b400;
+    transition:.35s;
+    border-radius:20px;
+}
+
+.nav-links a:hover{
+    color:#f4b400;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+    flex:2;
+    justify-content:center;
+}
+.quote-btn{
+    padding:12px 26px;
+    border-radius:40px;
+    background:#f4b400;
+    color:#08192f;
+    font-weight:bold;
+    text-decoration:none;
+    transition:.35s;
+    box-shadow:0 10px 25px rgba(244,180,0,.35);
+}
+
+.quote-btn:hover{
+    transform:translateY(-4px);
+    background:#ffc933;
+}
+
+.menu-icon{
+    display:none;
+    color:#fff;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.navbar{
+    padding:0 25px;
+}
+
+.nav-links{
+    position:absolute;
+    top:85px;
+    right:-100%;
+    width:280px;
+    background:#08192f;
+    flex-direction:column;
+    padding:35px;
+    gap:30px;
+    transition:.4s;
+    border-radius:0 0 0 20px;
+}
+
+.nav-links.open{
+    right:0;
+}
+
+.menu-icon{
+    display:block;
+}
+
+.quote-btn{
+    display:none;
+}
+
+.logo{
+    font-size:24px;
+}
+
+.logo span{
+    display:block;
+    font-size:15px;
+}
+
+}
