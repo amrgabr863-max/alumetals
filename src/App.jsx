@@ -48,15 +48,7 @@ function App() {
       <Statistics />
 
       <WhyChooseUs />
-<Hero />
-<About />
-<Services />
-<Gallery />
-<Statistics />
-<WhyChooseUs />
-<Testimonials />
-<Contact />
-<Footer />
+
       <Testimonials />
 
       <Contact />

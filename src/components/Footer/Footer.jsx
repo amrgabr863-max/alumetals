@@ -110,8 +110,19 @@ function Footer() {
       </div>
 
       <div className="copyright">
-        © 2026 جميع الحقوق محفوظة | الهندسية للألوميتال
-      </div>
+  <p>© 2026 جميع الحقوق محفوظة | الهندسية للألوميتال</p>
+
+  <p className="developer">
+    تطوير تقني بواسطة{" "}
+    <a
+      href="https://github.com/amrgabr863-max"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      عمرو تك
+    </a>
+  </p>
+</div>
     </footer>
   );
 }
