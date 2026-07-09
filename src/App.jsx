@@ -37,23 +37,17 @@ function App() {
 
       <Navbar />
 
-      <Hero />
+     <Hero />
+<About />
+<Gallery />
 
-      <About />
+<Services />
 
-      <Services />
-
-      <Gallery />
-
-      <Statistics />
-
-      <WhyChooseUs />
-
-      <Testimonials />
-
-      <Contact />
-
-      <Footer />
+<Statistics />
+<WhyChooseUs />
+<Testimonials />
+<Contact />
+<Footer /> 
 
       <WhatsAppButton />
 
