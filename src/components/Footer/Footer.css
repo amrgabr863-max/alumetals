@@ -13,12 +13,20 @@
 
 .footer-box h2,
 .footer-box h3{
+     color:#D4AF37;
     margin-bottom:20px;
+     font-weight:700;
+}
+.footer-box ul li a{
+     color:#ffffff
 }
 
 .footer-box p{
     line-height:1.8;
-    color:#ddd;
+    color:#D4AF37;
+}
+.footer-box p a{
+    color:#ffffff
 }
 
 .footer-box ul{
@@ -42,6 +50,10 @@
     gap:25px;
     font-size:26px;
     margin-bottom:20px;
+}
+
+.socials a{
+    color:#ffffff;
 }
 
 .socials svg{

@@ -40,16 +40,14 @@ function Contact() {
           </div>
 
           <div className="info-box">
-            <FaEnvelope className="icon" />
-
-            <div>
-              <h3>البريد الإلكتروني</h3>
-
-              <p>
-                info@alumetal.com
-              </p>
-            </div>
-          </div>
+  <FaEnvelope className="icon" />
+  <div>
+    <h3>البريد الإلكتروني</h3>
+    <a href="mailto:in_dark5@yahoo.com">
+      in_dark5@yahoo.com
+    </a>
+  </div>
+</div>
 
           <div className="info-box">
             <FaMapMarkerAlt className="icon" />
@@ -57,9 +55,7 @@ function Contact() {
             <div>
               <h3>العنوان</h3>
 
-              <p>
-                القاهرة - مصر
-              </p>
+             <p>العاشر من رمضان - الشرقية - مصر</p> 
             </div>
           </div>
 
